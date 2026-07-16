@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbucks - Blog</title>
+    <link rel="shortcut icon" href="imagen/globo.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top shadow-sm">
+        <div class="container">
+            <a>
+                <img src="imagen/logo.png" width="140" alt="Logo"></a>
+                <button class="navbar-toggler text-white border-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon" style="filter:invert(1)"></span>
+                </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-door-fill me-1"></i> Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html"><i class="bi bi-people-fill me-1"></i> Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tienda.html"><i class="bi bi-shop me-1"></i> Tienda
+                    <li class="nav-item"><a class="nav-link" href="contactos.html"><i class="bi bi-envelope-fill me-1"></i> Contactos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html"><i class="bi bi-journal-text me-1"></i> Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="noticias.html"><i class="bi bi-bell-fill me-1"></i> Noticias</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- CONTENIDO PRINCIPAL -->
+    <div class="container my-5">
+        <h1 class="text-center mb-5 font-weight-bold">Blog Starbucks</h1>
+
+        <div class="row g-4">
+            
+            <!-- COLUMNA IZQUIERDA: TARJETAS HORIZONTALES (Ocupa col-md-8) -->
+            <div class="col-12 col-md-8">
+                
+                <!-- Tarjeta Horizontal 1 -->
+                <div class="card mb-4 shadow-sm border-0 rounded overflow-hidden">
+                    <div class="row g-0">
+                        <div class="col-md-4">
+                            <img src="https://images.pexels.com/photos/5672904/pexels-photo-5672904.jpeg" class="img-fluid h-100 object-fit-cover" alt="Bebidas Starbucks">
+                        </div>
+                        <div class="col-md-8">
+                            <div class="card-body">
+                                <h5 class="card-title fw-bold text-success">Bebidas para cada momento del día</h5>
+                                <p class="card-text text-muted mb-2">
+                                    Desde un Espresso intenso hasta un Frappuccino® refrescante, existe una bebida para cada ocasión. Las opciones calientes, frías y de temporada permiten personalizar cada momento...
+                                </p>
+                                <p class="card-text mb-3"><small class="text-muted"><i class="bi bi-calendar3 me-1"></i>Publicado el 26 de Septiembre de 2024.</small></p>
+                                <!-- Botón que abre el Modal del Artículo 1 -->
+                                <button type="button" class="btn btn-success btn-sm px-3" data-bs-toggle="modal" data-bs-target="#modalBlog1">
+                                    Leer Artículo
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta Horizontal 2 -->
+                <div class="card mb-4 shadow-sm border-0 rounded overflow-hidden">
+                    <div class="row g-0">
+                        <div class="col-md-4">
+                            <img src="https://images.pexels.com/photos/11521796/pexels-photo-11521796.jpeg" class="img-fluid h-100 object-fit-cover" alt="Espacio Starbucks">
+                        </div>
+                        <div class="col-md-8">
+                            <div class="card-body">
+                                <h5 class="card-title fw-bold text-success">Un espacio para compartir</h5>
+                                <p class="card-text text-muted mb-2">
+                                    Las cafeterías se han convertido en espacios ideales para estudiar, trabajar, reunirse o simplemente disfrutar de un momento de tranquilidad. Un ambiente acogedor diseñado especialmente...
+                                </p>
+                                <p class="card-text mb-3"><small class="text-muted"><i class="bi bi-calendar3 me-1"></i>Publicado el 18 de Noviembre de 2024.</small></p>
+                                <!-- Botón que abre el Modal del Artículo 2 -->
+                                <button type="button" class="btn btn-success btn-sm px-3" data-bs-toggle="modal" data-bs-target="#modalBlog2">
+                                    Leer Artículo
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div> <!-- FIN COLUMNA IZQUIERDA -->
+
+            <!-- COLUMNA DERECHA: SIDEBAR (Ocupa col-md-4) -->
+            <div class="col-12 col-md-4">
+                <div class="p-4 border rounded bg-white shadow-sm mb-4">
+                    <h5 class="fw-bold mb-3 border-bottom pb-2">Categorías Populares</h5>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+                            Recetas de Café
+                            <span class="badge bg-success rounded-pill">12</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+                            Abastecimiento Ético
+                            <span class="badge bg-success rounded-pill">5</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center px-0">
+                            Compromiso Perfecto
+                            <span class="badge bg-success rounded-pill">8</span>
+                        </li>
+                    </ul>
+                </div>
+            </div> <!-- FIN COLUMNA DERECHA -->
+            
+        </div> <!-- FIN FILA -->
+    </div> <!-- FIN CONTAINER -->
+
+    <!-- ========================================== -->
+    <!-- Modal artículo 1: Bebidas para cada momento del día -->
+    <!-- ========================================== -->
+    <div class="modal fade" id="modalBlog1" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title fw-bold"><i class="bi bi-cup-hot-fill me-2"></i>Bebidas para cada momento del día</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="https://images.pexels.com/photos/5672904/pexels-photo-5672904.jpeg" class="img-fluid rounded w-100 mb-4 shadow-sm" alt="Detalle Bebidas">
+                    <h4 class="fw-bold text-success">Personaliza tu taza a tu propio estilo</h4>
+                    <p class="text-muted">
+                        Desde un Espresso intenso y concentrado hasta un Frappuccino® helado, dulce y sumamente refrescante, existe una preparación ideal esperando por ti en nuestras barras de servicio.
+                    </p>
+                    <p class="text-muted">
+                        Creemos que cada taza de café debe ser tan única como la persona que la bebe. Es por eso que ofrecemos múltiples alternativas de personalización: desde la selección de tipos de leche (entera, descremada, deslactosada, o vegetales como almendra, coco y soya), hasta la adición de jarabes saborizados, dosis adicionales de espresso y crema batida.
+                    </p>
+                    <p class="text-muted">
+                        Nuestros baristas están altamente calificados para dar vida a tus combinaciones favoritas, asegurando que cada sorbo te ofrezca una experiencia consistente de calidad de nivel mundial.
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar Artículo</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================== -->
+    <!-- Modal artículo 2: Un espacio para compartir -->
+    <!-- ========================================== -->
+    <div class="modal fade" id="modalBlog2" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title fw-bold"><i class="bi bi-people-fill me-2"></i>Un espacio para compartir</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="https://images.pexels.com/photos/5672904/pexels-photo-5672904.jpeg" class="img-fluid rounded w-100 mb-4 shadow-sm" alt="Detalle Espacio">
+                    <h4 class="fw-bold text-success">El Tercer Lugar: Más allá de tu casa y tu trabajo</h4>
+                    <p class="text-muted">
+                        En Starbucks, no solo servimos café de calidad excepcional; también diseñamos entornos cómodos y funcionales. Nos esforzamos por crear un ambiente acogedor que sirva de puente para conectarte con las personas y las ideas.
+                    </p>
+                    <p class="text-muted">
+                        Nuestras cafeterías se han convertido en el espacio ideal de encuentro para todo tipo de proyectos. Ya sea que busques un lugar tranquilo con Wi-Fi veloz para avanzar con tus estudios, realizar reuniones de trabajo colaborativo mediante nuestras amplias mesas, o simplemente desconectarte de la rutina diaria.
+                    </p>
+                    <p class="text-muted">
+                        Cada rincón está pensado al detalle, combinando una iluminación cálida, música ambiental cuidadosamente seleccionada y mobiliario ergonómico para que te sientas como en casa desde el primer momento.
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar Artículo</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!-- FOOTER -->
+<footer class="bg-success text-white py-4 mt-auto">
+    <div class="container">
+        <div class="row align-items-center">
+            <!-- Izquierda: Curso -->
+            <div class="col-12 col-md-4 text-center text-md-start mb-2 mb-md-0 order-2 order-md-1">
+                <span class="small">Curso de Diseño y Desarrollo Web</span>
+            </div>
+            <!-- Centro: Evaluación -->
+            <div class="col-12 col-md-4 text-center mb-2 mb-md-0 order-1 order-md-2">
+                <span class="small fw-bold">Evaluación Integral Isil © 2026-01</span>
+            </div>
+            <!-- Derecha: Redes Sociales  -->
+            <div class="col-12 col-md-4 text-center text-md-end order-3 order-md-3">
+                <a href="https://web.facebook.com/starbucksperu/" target="_blank" rel="noopener" class="text-white mx-2"><i class="bi bi-facebook"></i></a>
+                <a href="https://www.instagram.com/starbucks/" target="_blank" rel="noopener" class="text-white mx-2"><i class="bi bi-instagram"></i></a>
+                <a href="https://www.youtube.com/starbucks" target="_blank" rel="noopener" class="text-white mx-2"><i class="bi bi-youtube"></i></a>
+            </div>       
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap 5 Bundle con Popper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

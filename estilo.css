@@ -1,0 +1,53 @@
+/* Paleta de colores Starbucks */
+:root {
+    --sb-green: #00704A;
+    --sb-dark-green: #1E3932;
+    --sb-light-gold: #F2F0EB;
+    --sb-dark: #212529;
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+    background-color: #f9f9f9;
+}
+
+.carousel-item img {
+    height: 450px; 
+    object-fit: cover; 
+}
+
+/* Navbar personalizada */
+.navbar-custom {
+    background-color: var(--sb-dark-green);
+}
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+    color: #ffffff !important;
+}
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link.active {
+    color: #00D587 !important;
+}
+
+/* Footer personalizado */
+footer {
+    background-color: var(--sb-dark);
+    color: #d1d1d1;
+}
+
+/* Estilos adicionales para Scrollspy en nosotros.html */
+.scrollspy-example {
+    position: relative;
+    height: 350px;
+    overflow-y: scroll;
+}
+
+/* Botones personalizados */
+.btn-starbucks {
+    background-color: var(--sb-green);
+    color: white;
+}
+.btn-starbucks:hover {
+    background-color: var(--sb-dark-green);
+    color: white;
+}

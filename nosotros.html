@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbucks - Nosotros</title>
+    <link rel="shortcut icon" href="imagen/globo.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top shadow-sm">
+        <div class="container">
+            <a>
+                <img src="imagen/logo.png" width="140" alt="Logo"></a>
+                <button class="navbar-toggler text-white border-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon" style="filter:invert(1)"></span>
+                </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                   <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-door-fill me-1"></i> Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="nosotros.html"><i class="bi bi-people-fill me-1"></i> Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tienda.html"><i class="bi bi-shop me-1"></i> Tienda
+                    <li class="nav-item"><a class="nav-link" href="contactos.html"><i class="bi bi-envelope-fill me-1"></i> Contactos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html"><i class="bi bi-journal-text me-1"></i> Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="noticias.html"><i class="bi bi-bell-fill me-1"></i> Noticias</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido principal de nosotros.html -->
+<div class="container my-5">
+    <h1 class="text-center mb-4">Nuestra Organización</h1>
+    
+    <div class="row">
+        <!-- Navegación para Scrollspy -->
+        <div class="col-md-3 mb-4">
+            <div id="list-example" class="list-group">
+                <a class="list-group-item list-group-item-action" href="#list-item-1">Nuestra Historia</a>
+                <a class="list-group-item list-group-item-action" href="#list-item-2">Misión y Visión</a>
+                <a class="list-group-item list-group-item-action" href="#list-item-3">Valores Corporativos</a>
+            </div>
+            
+            <!-- Botón de colapso solicitado -->
+            <button class="btn btn-starbucks w-100 mt-3" type="button" data-bs-toggle="collapse" data-bs-target="#collapseInfo">
+                Leer más sobre el impacto social
+            </button>
+            <div class="collapse mt-2" id="collapseInfo">
+                <div class="card card-body text-muted small">
+                    Starbucks busca generar un impacto positivo más allá de servir café. La empresa apoya a las comunidades cafeteras mediante programas de capacitación para agricultores, impulsa el abastecimiento responsable de café y promueve iniciativas que contribuyen al desarrollo económico y al bienestar de las personas.
+                </div>
+            </div>
+        </div>
+        
+        <!-- Área de contenido con Scrollspy -->
+        <div class="col-md-9">
+            <div data-bs-spy="scroll" data-bs-target="#list-example" data-bs-offset="0" class="scrollspy-example p-3 bg-white border rounded" tabindex="0">
+                <h4 id="list-item-1">Nuestra Historia</h4>
+                <p> Desde nuestros inicios, creemos que una taza de café puede crear momentos de conexión. Lo que comenzó como una pequeña tienda especializada en café de alta calidad evolucionó hasta convertirse en una marca presente en miles de comunidades alrededor del mundo. Cada bebida refleja un proceso que comienza en las fincas cafeteras, continúa con una cuidadosa selección y tostado de los granos, y finaliza con la preparación de nuestros baristas, quienes transforman cada visita en una experiencia memorable.</p>
+                <hr>
+                <h4 id="list-item-2">Misión y Visión</h4>
+                <p> La misión busca inspirar y conectar a las personas a través del mejor café, ofreciendo experiencias memorables en cada visita y promoviendo una cultura basada en la calidad, el respeto y la cercanía con nuestras comunidades. <br> Mientras que la visión es ofrecer la cafetería preferida por quienes buscan calidad, innovación y un ambiente acogedor, fortaleciendo relaciones duraderas con nuestros clientes, colaboradores y productores de café mediante prácticas responsables y sostenibles.</p>
+                <hr>
+                <h4 id="list-item-3">Valores Corporativos</h4>
+                <p> Actuar con valentía, desafiar el statu quo y encontrar nuevas maneras de crecer como empresa y como personas, nos conectamos con transparencia, dignidad y respeto en cada interacción. Entre ellos, tenemos la calidad de nuestros productos con bebidas y alimentos preparados de altos estándares, mientras la conexión a través de los espacios donde las personas puedan reunirse, trabajar, estudiar o simplemente disfrutar de un momento especial. </p>
+            </div>
+        </div>
+    </div>
+
+        <!-- Acordeón de preguntas frecuentes (FAQ) -->
+    <h3 class="mt-5 text-center mb-4">Preguntas Frecuentes</h3>
+    <div class="accordion" id="accordionFAQ">
+    
+    <!-- Pregunta 1 -->
+    <div class="accordion-item">
+        <h2 class="accordion-header" id="headingOne">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false">
+                ¿Puedo trabajar o estudiar en Starbucks, con Wi-Fi gratuito?
+            </button>
+        </h2>
+        <!-- Su id debe ser collapseOne -->
+        <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+            <div class="accordion-body">
+                Sí, todas nuestras tiendas cuentan con conexión Wi-Fi gratuita de alta velocidad para que puedas trabajar, estudiar o disfrutar de tus actividades favoritas mientras acompañas tu bebida.
+            </div>
+        </div>
+    </div>
+    <!-- Pregunta 2 -->
+    <div class="accordion-item">
+        <h2 class="accordion-header" id="headingTwo">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false">
+                ¿Las bebidas pueden personalizarse?
+            </button>
+        </h2>
+        <!-- Su id debe ser collapseTwo -->
+        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+            <div class="accordion-body">
+                Sí. De acuerdo de la personalización de bebidas, como el tipo de leche, agregar jarabes, cambiar la cantidad de espresso u otros ingredientes.
+            </div>
+        </div>
+    </div>
+    <!-- Pregunta 3 -->
+    <div class="accordion-item">
+        <h2 class="accordion-header" id="headingThree">
+            <!-- Corregido: Ahora apunta a #collapseThree -->
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false">
+                ¿Starbucks participa en proyectos comunitarios?
+            </button>
+        </h2>
+        <!-- Corregido: Su id ahora es collapseThree -->
+        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFAQ">
+            <div class="accordion-body">
+                Sí. A través de su fundación y programas de voluntariado, Starbucks apoya organizaciones sin fines de lucro, proyectos educativos, acciones de ayuda ante desastres y actividades que fortalecen a las comunidades donde opera.
+            </div>
+        </div>
+    </div>
+
+</div>
+<!-- FOOTER -->
+<footer class="bg-success text-white py-4 mt-auto">
+    <div class="container">
+        <div class="row align-items-center">
+            <!-- Izquierda: Curso -->
+            <div class="col-12 col-md-4 text-center text-md-start mb-2 mb-md-0 order-2 order-md-1">
+                <span class="small">Curso de Diseño y Desarrollo Web</span>
+            </div>
+            <!-- Centro: Evaluación -->
+            <div class="col-12 col-md-4 text-center mb-2 mb-md-0 order-1 order-md-2">
+                <span class="small fw-bold">Evaluación Integral Isil © 2026-01</span>
+            </div>
+            <!-- Derecha: Redes Sociales  -->
+            <div class="col-12 col-md-4 text-center text-md-end order-3 order-md-3">
+                <a href="https://web.facebook.com/starbucksperu/" target="_blank" rel="noopener" class="text-white mx-2"><i class="bi bi-facebook"></i></a>
+                <a href="https://www.instagram.com/starbucks/" target="_blank" rel="noopener" class="text-white mx-2"><i class="bi bi-instagram"></i></a>
+                <a href="https://www.youtube.com/starbucks" target="_blank" rel="noopener" class="text-white mx-2"><i class="bi bi-youtube"></i></a>
+            </div>       
+        </div>
+    </div>
+</footer>
+
+<!-- Bootstrap 5 Bundle con Popper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
